@@ -8,7 +8,7 @@ The Settings page will allow you to activate and deactivate modules and apply mo
 
 ## Modules
 - [Google Maps](https://github.com/imFORZA/re-pro/wiki/Google-Maps-Module)
-- [iframe modules](example.com)
+- [Iframe Modules](https://github.com/imFORZA/re-pro/wiki/Iframe-Modules)
 
 
 
