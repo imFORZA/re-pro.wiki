@@ -7,7 +7,7 @@ You can access the settings page in the admin panel under Settings->Real Estate 
 The Settings page will allow you to activate and deactivate modules and apply module specific settings globally. Currently the Settings page only supports the Google maps module, more to come soon...
 
 ## Modules
-- [Google Maps](example.com)
+- [Google Maps](https://github.com/imFORZA/re-pro/wiki/Google-Maps-Module)
 - [iframe modules](example.com)
 
 
