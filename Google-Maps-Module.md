@@ -17,7 +17,6 @@ The wp_google_maps shortcode supports the following attributes:
 - lat
 - lng
 - info
-- style
 - zoom
 
 
