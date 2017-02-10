@@ -8,6 +8,7 @@ You can apply custom styling to your maps with ease using Googles JSON styling s
 
 ### Shortcodes
 To use a google maps shortcode insert the following into your content.
+
 `[wp_google_maps lat="33.9192" lng="-118.4165"]`
 
 The wp_google_maps shortcode supports the following attributes:
